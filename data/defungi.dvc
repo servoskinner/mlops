@@ -1,0 +1,6 @@
+outs:
+- md5: 0f13fb724e38d089a9fe7d9ef3485a40.dir
+  size: 158901397
+  nfiles: 9114
+  hash: md5
+  path: defungi

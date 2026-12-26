@@ -1,0 +1,5 @@
+defungi
+__pycache__
+*.pt
+*.zip
+*.db
